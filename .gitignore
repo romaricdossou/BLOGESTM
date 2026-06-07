@@ -1,0 +1,13 @@
+# Fichier de connexion à la base de données (ne jamais commiter)
+blog/config/connexion.php
+
+# Dossier des images uploadées
+blog/images/articles/
+
+# Fichiers temporaires
+*.tmp
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
